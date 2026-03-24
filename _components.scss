@@ -1,0 +1,13 @@
+// EACH
+@each $item in $menu-items {
+  .menu-#{$item} {
+    font-weight: bold;
+  }
+}
+
+// FOR
+@for $i from 1 through 3 {
+  .m-top-#{$i} {
+    margin-top: $i * 10px;
+  }
+}

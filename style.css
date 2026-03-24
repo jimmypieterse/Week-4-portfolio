@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+body {
+  background: #0f0f0f;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background: #1a1a1a;
+  padding: 20px;
+  border-bottom: 2px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+header nav {
+  position: relative;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+header nav ul li a:hover {
+  color: #4a90e2;
+}
+header nav .hamburger {
+  width: 30px;
+  height: 3px;
+  background: #fff;
+  display: none;
+  position: relative;
+  cursor: pointer;
+}
+header nav .hamburger:before, header nav .hamburger:after {
+  content: "";
+  width: 30px;
+  height: 3px;
+  background: #fff;
+  position: absolute;
+  left: 0;
+}
+header nav .hamburger:before {
+  top: -8px;
+}
+header nav .hamburger:after {
+  top: 8px;
+}
+header nav input[type=checkbox] {
+  display: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px;
+  background: #141414;
+}
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.intro-grid article {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+.intro-grid article h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.menu-home {
+  font-weight: bold;
+}
+
+.menu-projects {
+  font-weight: bold;
+}
+
+.menu-about {
+  font-weight: bold;
+}
+
+.m-top-1 {
+  margin-top: 10px;
+}
+
+.m-top-2 {
+  margin-top: 20px;
+}
+
+.m-top-3 {
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: #1a1a1a;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    width: 200px;
+    padding: 20px;
+    border: 1px solid #333;
+  }
+  #menu-toggle:checked + label + ul {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+  .intro-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+}/*# sourceMappingURL=style.css.map */

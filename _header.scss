@@ -1,0 +1,67 @@
+header {
+  background: #1a1a1a;
+  padding: $spacing;
+  border-bottom: 2px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    margin: 0;
+    font-size: 26px;
+  }
+
+  nav {
+    position: relative;
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+
+      li {
+        a {
+          color: $light;
+          text-decoration: none;
+          font-size: 18px;
+          transition: 0.3s;
+
+          &:hover {
+            color: $primary;
+          }
+        }
+      }
+    }
+
+    .hamburger {
+      width: 30px;
+      height: 3px;
+      background: $light;
+      display: none;
+      position: relative;
+      cursor: pointer;
+
+      &:before,
+      &:after {
+        content: "";
+        width: 30px;
+        height: 3px;
+        background: $light;
+        position: absolute;
+        left: 0;
+      }
+
+      &:before {
+        top: -8px;
+      }
+
+      &:after {
+        top: 8px;
+      }
+    }
+
+    input[type="checkbox"] {
+      display: none;
+    }
+  }
+}
